@@ -1,8 +1,6 @@
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062F35,50:087F8C,100:20C5B5&height=190&section=header&text=ANAS%20BEDRAOUI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=COMPUTATIONAL%20BIOLOGY%20%7C%20MULTI-OMICS%20%7C%20BIOMEDICAL%20AI&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062F35,50:087F8C,100:20C5B5&height=190&section=header&text=ANAS%20BEDRAOUI%2C%20PhD&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=COMPUTATIONAL%20BIOLOGY%20%7C%20MULTI-OMICS%20%7C%20BIOMEDICAL%20AI&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=20C5B5&center=true&vCenter=true&width=700&lines=Turning+complex+biology+into+clear+insights;Exploring+the+world+of+multi-omics;Building+interpretable+biomedical+AI;Making+data+tell+its+scientific+story" alt="Animated typing headline" />
 </a>
