@@ -16,7 +16,7 @@
 
 ---
 
-## `01` — ABOUT ME
+## `01` - ABOUT ME
 
 I'm **Anas Bedraoui, PhD**, a Postdoctoral Associate at **The University of Texas Rio Grande Valley (UTRGV)**.
 
@@ -25,62 +25,6 @@ My work sits at the intersection of computational biology, multi-omics, and biom
 I work with complex biological datasets to uncover meaningful patterns, extract reliable insights, and translate computational results into clear scientific stories.
 
 > My goal: make biomedical AI not only powerful, but also understandable, trustworthy, and biologically meaningful.
-
-## `02` — RESEARCH INTERESTS
-
-| Focus | What drives my work |
-|:--|:--|
-| 🧬 **Multi-omics** | Integrating information across biological data layers |
-| 🔬 **Computational Biology** | Extracting biological meaning from complex datasets |
-| 🤖 **Biomedical AI** | Developing intelligent approaches to biomedical questions |
-| 📊 **Scientific Data Analysis** | Turning raw results into interpretable discoveries |
-
-## `03` — RESEARCH PHILOSOPHY
-
-<div align="center">
-
-**DATA → COMPUTATION → INTERPRETATION → DISCOVERY**
-
-</div>
-
-- **Interpretability:** results should be understandable.
-- **Reliability:** conclusions should be supported by evidence.
-- **Biological relevance:** computational performance must connect to biology.
-- **Reproducibility:** good science should be transparent and repeatable.
-
-
-<h2 align="center">
-  <span> 04 — GITHUB ACTIVITY</span>
-</h2>
-
-<div align="center">
-
-  <a href="https://github.com/AnasBedr">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/AnasBedr?tab=repositories">
-    <img src="https://img.shields.io/badge/RESEARCH_AND_CODE-1C1C1C?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <br/><br/>
-
-  <i>Building, experimenting, learning, and contributing — one commit at a time.</i>
-
-</div>
-
-
-## `05` — BEYOND THE CODE
-
-I enjoy the process of turning messy datasets, unexpected results, and complicated computational problems into clear scientific stories.
-
-Sometimes the data makes sense immediately. Sometimes the code has other plans. That's research.
-
-## `06` — LET'S CONNECT
-
-Interested in computational biology, multi-omics, biomedical AI, or scientific collaboration?
-
-Let's connect and exchange ideas.
 
 <div align="center">
 
