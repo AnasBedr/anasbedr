@@ -8,11 +8,11 @@
 </a>
 
 <br/>
-
 <a href="https://anasbedraoui.com/"><img src="https://img.shields.io/badge/WEBSITE-087F8C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/anasbedraoui/"><img src="https://img.shields.io/badge/LINKEDIN-129E9A?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/AnasBedr"><img src="https://img.shields.io/badge/GITHUB-1C1C1C?style=for-the-badge&logo=github&logoColor=white" /></a>
-
+<a href="https://scholar.google.co.in/citations?view_op=list_works&hl=en&hl=en&user=PSefkh4AAAAJ"><img src="https://img.shields.io/badge/GOOGLE_SCHOLAR-087F8C?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+<a href="https://orcid.org/0000-0003-4069-5575"><img src="https://img.shields.io/badge/ORCID-20C5B5?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 </div>
 
 ---
