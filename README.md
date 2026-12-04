@@ -26,7 +26,7 @@ My work sits at the intersection of computational biology, multi-omics, and biom
 >I work with complex biological datasets to uncover meaningful patterns, extract reliable insights, and translate computational results into clear scientific stories.
 
 <div align="center">
-<a href="https://www.linkedin.com/in/anasbedraoui/"><img src="https://img.shields.io/badge/LET'S_CONNECT-20C5B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:anasbedr@gmail.com"><img src="https://img.shields.io/badge/LET'S_CONNECT-20C5B5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20C5B5,50:087F8C,100:062F35&height=65&section=footer" width="100%" />
 </div>
