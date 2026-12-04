@@ -23,16 +23,9 @@ I'm **Anas Bedraoui, PhD**, a Postdoctoral Associate at **The University of Texa
 
 My work sits at the intersection of computational biology, multi-omics, and biomedical artificial intelligence.
 
-I work with complex biological datasets to uncover meaningful patterns, extract reliable insights, and translate computational results into clear scientific stories.
-
-> My goal: make biomedical AI not only powerful, but also understandable, trustworthy, and biologically meaningful.
-
+>I work with complex biological datasets to uncover meaningful patterns, extract reliable insights, and translate computational results into clear scientific stories.
 <div align="center">
-
 <a href="https://www.linkedin.com/in/anasbedraoui/"><img src="https://img.shields.io/badge/LET'S_CONNECT-DC143C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
 <br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,50:8B0000,100:170000&height=65&section=footer" width="100%" />
-
 </div>
