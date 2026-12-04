@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:170000,50:8B0000,100:DC143C&height=190&section=header&text=ANAS%20BEDRAOUI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=COMPUTATIONAL%20BIOLOGY%20%7C%20MULTI-OMICS%20%7C%20BIOMEDICAL%20AI&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
 
@@ -30,8 +31,8 @@ I work with complex biological datasets to uncover meaningful patterns, extract 
 
 <a href="https://www.linkedin.com/in/anasbedraoui/"><img src="https://img.shields.io/badge/LET'S_CONNECT-DC143C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,50:8B0000,100:170000&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,50:8B0000,100:170000&height=65&section=footer" width="100%" />
 
 </div>
