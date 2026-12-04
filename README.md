@@ -48,17 +48,27 @@ I work with complex biological datasets to uncover meaningful patterns, extract 
 - **Biological relevance:** computational performance must connect to biology.
 - **Reproducibility:** good science should be transparent and repeatable.
 
-## `04` — GITHUB ACTIVITY
+
+<h2 align="center">
+  <span> 04 — GITHUB ACTIVITY</span>
+</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AnasBedr&show_icons=true&hide_border=true&bg_color=00000000&title_color=FF4D4D&icon_color=DC143C&text_color=CCCCCC&ring_color=DC143C" alt="GitHub statistics" />
+  <a href="https://github.com/AnasBedr">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasBedr&layout=compact&hide_border=true&bg_color=00000000&title_color=FF4D4D&text_color=CCCCCC" alt="Most used languages" />
+  <a href="https://github.com/AnasBedr?tab=repositories">
+    <img src="https://img.shields.io/badge/RESEARCH_AND_CODE-1C1C1C?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AnasBedr&bg_color=00000000&color=FF6666&line=DC143C&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <br/><br/>
+
+  <i>Building, experimenting, learning, and contributing — one commit at a time.</i>
 
 </div>
+
 
 ## `05` — BEYOND THE CODE
 
