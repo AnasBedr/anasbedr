@@ -17,7 +17,7 @@
 
 ## `01` - ABOUT ME
 
-I'm **Anas Bedraoui, PhD**, a Postdoctoral Associate at **The University of Texas Rio Grande Valley (UTRGV)**.
+I'm **Anas Bedraoui, PhD**, an incoming Postdoctoral Associate at **The University of Texas Rio Grande Valley (UTRGV)**.
 
 My work sits at the intersection of computational biology, multi-omics, and biomedical artificial intelligence.
 
