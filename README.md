@@ -27,11 +27,8 @@ My work sits at the intersection of computational biology, multi-omics, and biom
 
 ## `02` - FEATURED PROJECTS
 
-| Project | What you can do |
-| :--- | :--- |
-| [**ProtBed MS Normalize**](https://github.com/AnasBedr/protbed-ms-normalize) | Clean mass spectrometry spreadsheets and standardize feature tables with Python or the command line. |
-| [**ProtBed Benchmarks**](https://github.com/AnasBedr/protbed-benchmarks) | Compare ProtBed results with independent Python analyses across four public datasets. |
-| [**AI in Animal Venomics**](https://github.com/AnasBedr/animal-venomics-figure-prompts) | Trace the prompts and revisions behind five scientific figures and a graphical abstract. |
+1. [**ProtBed**](https://protbed.com/)
+2. *Coming soon*
 
 <div align="center">
 <a href="mailto:anasbedr@gmail.com"><img alt="Email Anas Bedraoui" src="https://img.shields.io/badge/LET'S_CONNECT-20C5B5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
