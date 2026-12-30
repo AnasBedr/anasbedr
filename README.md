@@ -202,8 +202,10 @@ I designed and fabricated custom lower-limb prostheses, verified dimensions and 
 
 ## Writing
 
-- [The Imposter Club](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC) · *Science*, 2025
-- [Being a PhD student in Morocco today](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC) · *eLife*, 2024
+| Journal | Essay | Year |
+| :---: | --- | ---: |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC"><img src="assets/science.svg" width="122" alt="Science"></a> | [The Imposter Club](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC) | 2025 |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC"><img src="assets/elife.svg" width="122" alt="eLife"></a> | [Being a PhD student in Morocco today](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC) | 2024 |
 
 ---
 
