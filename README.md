@@ -18,7 +18,6 @@ I'm **Anas Bedraoui**, an incoming Postdoctoral Associate in Human Genetics at *
 
 - **[ProtBed](https://protbed.com/)** — I built a web platform for exploring quantitative mass spectrometry data and training predictive models. [Read the project description](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:HDshCWvjkbEC).
 - **[Neurotox](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:qxL8FJ1GzNcC)** — Can a model recognize signs of neurotoxicity in protein sequences across venomous species? Our 2026 bioRxiv preprint explores that question.
-- **SWAP-AI** — I’m leading a Delphi study on what researchers should report when they use AI to develop scientific web applications.
 
 ## Selected publications
 
