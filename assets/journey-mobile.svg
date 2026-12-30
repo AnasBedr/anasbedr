@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="402" viewBox="0 0 400 402">
+<title>From mechatronics to human genetics</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081421"/><stop offset="1" stop-color="#103442"/></linearGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#96d4fa" opacity=".14"/></pattern></defs>
+<style>
+text{font: bold 19px Arial,sans-serif; fill:#f4faff}
+.year{font:bold 15px monospace;letter-spacing:1px}
+.sub{font:16px Arial,sans-serif;fill:#b1cddd}
+@keyframes ping{0%{opacity:.9;transform:scale(.85)}24%,100%{opacity:0;transform:scale(1.32)}}
+@keyframes trace{0%{stroke-dashoffset:80}75%,100%{stroke-dashoffset:-240}}
+@keyframes light{0%,22%{fill-opacity:.32}28%,96%{fill-opacity:.06}100%{fill-opacity:.32}}
+.pulse{animation:ping 8s ease-out infinite;opacity:0}
+.disc{animation:light 8s linear infinite;fill-opacity:.1}
+.signal{stroke-dasharray:80 400;animation:trace 8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.signal{opacity:0}}
+</style>
+<rect width="100%" height="100%" rx="17" fill="url(#bg)"/><rect width="100%" height="100%" rx="17" fill="url(#dot)"/><path d="M54 57V345" stroke="#355567" stroke-width="2"/><path class="signal" pathLength="240" d="M54 57V345" stroke="#81f6de" stroke-width="3"/><g transform="translate(54 57)">
+<g stroke="#68f0d2" stroke-width="2" fill="none">
+<circle r="38" class="pulse" style="animation-delay:0s"/>
+<circle r="36" fill="#0a1d2a"/><circle class="disc" r="36" fill="#68f0d2" style="animation-delay:0s"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="#0a1d2a"><path d="M-23 20h43M-15 19l3-9h16l4 9M-5 10L-18-6 0-22 16-12M14-7l-4 7 6 4M21-9l5 4-1 8"/><circle cx="-18" cy="-6" r="4"/><circle cx="0" cy="-22" r="4"/><circle cx="16" cy="-12" r="4"/></g></g>
+<g transform="translate(55 -20)" text-anchor="start">
+<text class="year" style="fill:#68f0d2">2017 – 2020</text>
+<text y="26">Mechatronics</text><text y="50" class="sub">Bachelor’s · Hassan 1st</text></g></g><g transform="translate(54 153)">
+<g stroke="#60d8ff" stroke-width="2" fill="none">
+<circle r="38" class="pulse" style="animation-delay:2s"/>
+<circle r="36" fill="#0a1d2a"/><circle class="disc" r="36" fill="#60d8ff" style="animation-delay:2s"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="#0a1d2a"><path d="M-27 1h8l4-9 6 20L-2-23 5 22l6-32 5 11h11"/><path opacity=".4" d="M-24-19h11M14 17h10"/></g></g>
+<g transform="translate(55 -20)" text-anchor="start">
+<text class="year" style="fill:#60d8ff">2020 – 2022</text>
+<text y="26">Biomedical engineering</text><text y="50" class="sub">Master’s · Hassan 1st</text></g></g><g transform="translate(54 249)">
+<g stroke="#b6adff" stroke-width="2" fill="none">
+<circle r="38" class="pulse" style="animation-delay:4s"/>
+<circle r="36" fill="#0a1d2a"/><circle class="disc" r="36" fill="#b6adff" style="animation-delay:4s"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="#0a1d2a"><path d="M-24 7Q-21-22-7-15C5-9-22 17 1 19S6-25 21-13Q32 2 6 2T-13 15"/><circle cx="-24" cy="7" r="3"/><circle cx="21" cy="-13" r="3"/><circle cx="1" cy="19" r="3"/></g></g>
+<g transform="translate(55 -20)" text-anchor="start">
+<text class="year" style="fill:#b6adff">2022 – 2026</text>
+<text y="26">Computational biology</text><text y="50" class="sub">PhD · UM6P</text></g></g><g transform="translate(54 345)">
+<g stroke="#ffcf84" stroke-width="2" fill="none">
+<circle r="38" class="pulse" style="animation-delay:6s"/>
+<circle r="36" fill="#0a1d2a"/><circle class="disc" r="36" fill="#ffcf84" style="animation-delay:6s"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="#0a1d2a"><g stroke-width="7"><path d="M-21-17C-21 1-6-6-6 18M-6-17C-6 1-21-6-21 18"/><path opacity=".72" d="M9-9C9 3 22 0 22 18M22-9C22 3 9 0 9 18"/></g><path d="M15-24v7M11.5-20.5h7"/></g></g>
+<g transform="translate(55 -20)" text-anchor="start">
+<text class="year" style="fill:#ffcf84">2026 – Present</text>
+<text y="26">Human genetics</text><text y="50" class="sub">Postdoc · UTRGV</text></g></g></svg>

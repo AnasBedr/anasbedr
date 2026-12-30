@@ -12,13 +12,120 @@
 
 </div>
 
-I'm **Anas Bedraoui**, an incoming Postdoctoral Associate in Human Genetics at **The University of Texas Rio Grande Valley**.
+I'm **Anas Bedraoui**, a Postdoctoral Associate in Human Genetics at **The University of Texas Rio Grande Valley**.
 
 During my **PhD in Computational Biology**, I combined multi-omics and AI to study snake venom. I explored what protein sequences reveal about neurotoxicity and how molecular changes after a snakebite can help us track the effects of antivenom.
 
 I’m curious about how **AI agents powered by frontier models** can help answer biomedical questions. When a potential biomarker looks promising in one patient cohort but fails in another, can an agent help explain why and propose an experiment to test its explanation?
 
 I’m also interested in developing **reporting guidelines for biomedical AI**. I want a future where any research team can trace how an agent reached a conclusion, see where human judgment shaped the analysis, and independently test whether the finding holds up.
+
+## Education and experience
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/journey-mobile.svg">
+  <img src="assets/journey.svg" width="100%" alt="Mechatronics (2017–2020), biomedical engineering (2020–2022), computational biology (2022–2026) and human genetics (2026–present)">
+</picture>
+
+### Education
+
+<details>
+<summary><strong>PhD in Computational Biology · UM6P</strong> · 2022–2026 · Highest Honors</summary>
+
+**Mohammed VI Polytechnic University** · Morocco · September 2022 – July 2026
+
+*The Convergence of Artificial Intelligence Approaches for Identifying Neurotoxicity Hallmarks and Advancing Snakebite Antivenom Strategies.*
+
+I developed deep learning models and explainable AI pipelines to study structural features associated with neurotoxicity, support drug discovery and prioritize biomarkers.
+
+**PhD with Distinction** · Très Honorable avec Félicitations du Jury
+
+</details>
+
+<details>
+<summary><strong>Master’s in Biomedical Engineering · Hassan 1st University</strong> · 2020–2022</summary>
+
+**Hassan 1st University** · Morocco · September 2020 – July 2022
+
+I studied biomechatronics, electromyography (EMG) signal processing and intelligent prosthetics. I built a working 3D-printed bionic arm for people with transradial amputations. Surface EMG sensors translated muscle activity into movement. Our work received the **Best Paper Award at ICBAIR 2022**.
+
+</details>
+
+<details>
+<summary><strong>Bachelor’s in Mechatronics Engineering · Hassan 1st University</strong> · 2017–2020</summary>
+
+**Faculty of Sciences and Techniques, Settat** · Morocco · September 2017 – July 2020
+
+I designed robotic automation and embedded control systems, modeled mechanical assemblies in SOLIDWORKS and studied robot kinematics.
+
+</details>
+
+### Research and professional experience
+
+**Postdoctoral Associate in Human Genetics · The University of Texas Rio Grande Valley**  
+College of Science · Brownsville, Texas, USA · December 2026 – Present
+
+I lead [**SWAP-AI**](https://swap-ai.org/), a reporting guideline for scientific web applications and platforms built with artificial intelligence.
+
+<details>
+<summary><strong>Early-Career Advisory Group (ECAG) member · eLife</strong> · 2024–Present</summary>
+
+**eLife Sciences Publications, Ltd.** · Cambridge, UK · Remote · August 2024 – Present
+
+I advise eLife leadership on open science, research integrity and peer review. I advocate for global research equity and early-career representation in publishing policy. The role includes an annual discretionary research honorarium.
+
+</details>
+
+<details>
+<summary><strong>Founder and Lead Architect · ProtBed</strong> · 2026</summary>
+
+**[ProtBed](https://protbed.com/)** · [bio.tools registry](https://bio.tools/protbed) · Online · July – October 2026
+
+I built a platform for statistical and multivariate analysis of quantified LC-MS and GC-MS data. The browser processes large feature matrices locally, so users can analyze their data without uploading it to a server.
+
+I automated differential testing with Welch’s t-test and false discovery rate correction, dimensionality reduction with PCA and UMAP, hierarchical clustering and machine learning evaluation.
+
+</details>
+
+<details>
+<summary><strong>Graduate Teaching Assistant · UM6P</strong> · 2025–2026</summary>
+
+**Faculty of Medical Sciences, Mohammed VI Polytechnic University** · Benguerir, Morocco · September 2025 – July 2026
+
+I taught **80 certified hours** of biostatistics, machine learning and computational biology to second-year medical and pharmacy students. Topics included Python, convolutional neural networks, embeddings, AlphaFold and natural language processing.
+
+I supervised three nursing students’ undergraduate research projects on clinical data analysis and scientific reporting.
+
+</details>
+
+<details>
+<summary><strong>Visiting Scholar · UTRGV Human Genetics</strong> · 2025</summary>
+
+**The University of Texas Rio Grande Valley** · Brownsville, Texas, USA · February – August 2025
+
+I worked with geneticists to model high-dimensional omics datasets using machine learning. I gave invited talks at the National Natural Toxins Research Center and Department of Chemistry Seminar Series at Texas A&M University–Kingsville and at UTRGV’s Jean W. MacCluer and Bennett Dyke Seminar Series.
+
+</details>
+
+<details>
+<summary><strong>Independent Technical Consultant</strong> · 2020–2025</summary>
+
+**Referral-based engagements** · Morocco · Remote · July 2020 – January 2025
+
+- I advised researchers, clinicians and private clients on machine learning models, statistical evaluation and automated data workflows.
+- I designed a mobility walker in SOLIDWORKS, analyzed load distribution and prepared material specifications and manufacturing documentation.
+- I advised a Swedish biotechnology firm on entering Morocco’s therapeutic venomics market, including a review of regional biodiversity.
+
+</details>
+
+<details>
+<summary><strong>Biomechanical Engineering Intern · Hand In Hand NGO</strong> · 2021</summary>
+
+**Hand In Hand NGO** · Cairo, Egypt · August – September 2021
+
+I designed and fabricated custom lower-limb prostheses, verified dimensions and tested durability and biomechanical safety. I worked with clinicians to calibrate rehabilitation devices and assess patient mobility under local regulatory standards.
+
+</details>
 
 ## Selected publications
 
@@ -77,8 +184,6 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
   I reviewed student research in statistical computing and statistical graphics.
 - **UM6P Ambassador · Mohammed VI Polytechnic University** · Benguerir, Morocco · December 2024  
   UM6P selected me to represent the university at the Campus of Excellence, where I presented alongside Sir Richard J. Roberts, a 1993 Nobel laureate in Physiology or Medicine. University media and press coverage featured my work in research, biotechnology and youth leadership.
-- **eLife Early-Career Advisory Group (ECAG)** · Cambridge, UK · Remote · Selected August 2024  
-  I represent early-career biomedical and computational researchers in discussions about scientific publishing reform and open-access governance. The role includes an annual discretionary research honorarium.
 
 ## Research grants, honors and awards
 
