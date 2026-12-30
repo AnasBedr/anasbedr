@@ -20,11 +20,6 @@ I’m curious about how **AI agents powered by frontier models** can help answer
 
 I’m also interested in developing **reporting guidelines for biomedical AI**. I want a future where any research team can trace how an agent reached a conclusion, see where human judgment shaped the analysis, and independently test whether the finding holds up.
 
-## What I'm working on
-
-- **[ProtBed](https://protbed.com/)** — I built a web platform for exploring quantitative mass spectrometry data and training predictive models. [Read the project description](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:HDshCWvjkbEC).
-- **[Neurotox](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:qxL8FJ1GzNcC)** — Can a model recognize signs of neurotoxicity in protein sequences across venomous species? Our 2026 bioRxiv preprint explores that question.
-
 ## Selected publications
 
 | Year | Research | Journal |
@@ -35,6 +30,11 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 | 2022 | [CXAI: Explaining convolutional neural networks for medical imaging diagnostic](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:u-x6o8ySG0sC) | *Electronics* |
 
 [Full publication list on Google Scholar](https://scholar.google.co.in/citations?user=PSefkh4AAAAJ&hl=en)
+
+## Preprints
+
+- [**scDisentangle**: sequential disentanglement for single-cell perturbation response prediction](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:dhFuZR0502QC) · *bioRxiv* · November 2026
+- [**Neurotox**: Deep learning decodes conserved hallmarks of neurotoxicity across venomous species](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:qxL8FJ1GzNcC) · *bioRxiv* · March 2026
 
 ## Peer review
 
