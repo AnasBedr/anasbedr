@@ -46,10 +46,10 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 
 ## Selected talks
 
-- **Broad Institute of Harvard and MIT** · Cambridge, MA · June 2026
-- **UTRGV Department of Human Genetics** · Jean W. MacCluer and Bennett Dyke Lectureship · June 2025
-- **Texas A&M University–Kingsville** · *What Makes a Protein Neurotoxic? Deep Learning Suggests a Strong Answer in Sequence Alone* · April 2025
-- **22nd World Congress of the International Society on Toxinology** · Early Career Talk on AI in venomics and toxinology · National University of Singapore · May 2024
+- **Broad Institute of Harvard and MIT** · Cambridge, MA, USA 🇺🇸 · June 2026
+- **UTRGV Department of Human Genetics** · Jean W. MacCluer and Bennett Dyke Lectureship · Brownsville, TX, USA 🇺🇸 · June 2025
+- **Texas A&M University–Kingsville** · *Chemistry Seminars* · Kingsville, TX, USA 🇺🇸 · April 2025
+- **National University of Singapore** · 22nd World Congress of the International Society on Toxinology · Singapore 🇸🇬 · May 2024
 
 [All talks and presentations](https://anasbedraoui.com/#talks)
 
