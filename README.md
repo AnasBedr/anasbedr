@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="profile-mobile.svg">
-  <img src="profile.svg" width="100%" alt="Anas Bedraoui, PhD — Computational biology, multi-omics and biomedical AI">
+  <img src="profile.svg" width="100%" alt="Anas Bedraoui, PhD — rotating 3D protein and mass spectrum">
 </picture>
 
 <div align="center">
