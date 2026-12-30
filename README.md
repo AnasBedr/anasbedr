@@ -38,10 +38,11 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 
 ## Peer review
 
-| Journal or publisher | Reviewing experience |
+| Journal, publisher or conference | Reviewing experience |
 | --- | --- |
 | <a href="https://ieeeaccess.ieee.org/"><img src="assets/ieee-access.svg" width="154" alt="IEEE Access"></a> | I’ve completed **50+ peer reviews** for *IEEE Access*. |
 | <a href="https://www.frontiersin.org/"><img src="assets/frontiers.svg" width="154" alt="Frontiers"></a> | I’ve reviewed manuscripts for [Frontiers in Pharmacology](https://www.frontiersin.org/journals/pharmacology), [Frontiers in Immunology](https://www.frontiersin.org/journals/immunology), and [Frontiers in Aging Neuroscience](https://www.frontiersin.org/journals/aging-neuroscience). |
+| <a href="https://biomedicalimaging.org/2027/"><img src="assets/isbi-2027.webp" width="105" alt="ISBI 2027"></a> | I reviewed submissions for the [**2027 IEEE International Symposium on Biomedical Imaging (ISBI)**](https://biomedicalimaging.org/2027/). |
 
 ## Selected talks
 
