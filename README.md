@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-mobile-63856eb6.svg">
-  <img src="assets/profile-9a3dc199.svg" width="100%" alt="Anas Bedraoui, PhD — rotating 3D protein and mass spectrum">
+  <source media="(max-width: 600px)" srcset="assets/profile-mobile-cat-7ce7c59f.svg">
+  <img src="assets/profile-cat-fbeb0992.svg" width="100%" alt="Anas Bedraoui, PhD — rotating 3D protein and a kitten jumping across mass spectrum peaks">
 </picture>
 
 <div align="center">
