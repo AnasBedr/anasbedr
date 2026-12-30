@@ -47,21 +47,25 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 
 ## Selected talks
 
-### 🇺🇸 United States
+### <img src="assets/flags/us.png" height="16" alt=""> United States
 
 - **Broad Institute of Harvard and MIT** · Cambridge, MA · June 2026
 - **UTRGV Department of Human Genetics** · Jean W. MacCluer and Bennett Dyke Lectureship · Brownsville, TX · June 2025
 - **Texas A&M University–Kingsville** · *Chemistry Seminars* · Kingsville, TX · April 2025
 
-### 🇸🇬 Singapore
+### <img src="assets/flags/sg.png" height="16" alt=""> Singapore
 
 - **National University of Singapore** · Early-career talk at the 22nd World Congress of the International Society on Toxinology · May 2024
 
-### 🇲🇦 Morocco
+### <img src="assets/flags/ma.png" height="16" alt=""> Morocco
 
 - **International Campus of Excellence Africa** · Keynote speaker on *Artificial Intelligence Methods to Unveil Conformational Hallmarks of Neurotoxicity* · Benguerir · October 2024
 - **International Conference on Robotics & AI (ICORA)** · Keynote speaker · Benguerir · October 2024
 - **International Conference of Big Data, Artificial Intelligence, and Robotics (ICBAIR)** · Oral presentation on developing and testing a low-cost prosthetic arm for amputees in developing countries · Cadi Ayyad University, Marrakech · November 2022
+
+### <img src="assets/flags/gb.png" height="16" alt=""> United Kingdom
+
+- **Venoms and Toxins 2023 (10th International Toxinology Meeting)** · [Flash talk on therapeutic applications of snake venom and computational toxinology](https://www.youtube.com/watch?v=XatqenCd_IU) · St Edmund Hall, Oxford · August 22–24, 2023
 
 [All talks and presentations](https://anasbedraoui.com/#talks)
 
