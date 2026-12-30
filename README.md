@@ -129,12 +129,12 @@ I designed and fabricated custom lower-limb prostheses, verified dimensions and 
 
 ## Selected publications
 
-| Year | Research | Journal |
-| --- | --- | --- |
-| 2026 | [Multi-cohort transcriptomic integration reveals E2F-centered regulatory networks and lncRNA programs in primary glioblastoma](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:hFOr9nPyWt4C) | *Functional & Integrative Genomics* |
-| 2025 | [Bioinformatics-Guided Identification and Quantification of Biomarkers of *Crotalus atrox* Envenoming and Its Neutralization by Antivenom](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:_kc_bZDykSQC) | *Molecular & Cellular Proteomics* |
-| 2024 | [Therapeutic potential of snake venom: Toxin distribution and opportunities in deep learning for novel drug discovery](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ZeXyd9-uunAC) | *Medicine in Drug Discovery* |
-| 2022 | [CXAI: Explaining convolutional neural networks for medical imaging diagnostic](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:u-x6o8ySG0sC) | *Electronics* |
+| Journal or publisher | Research | Year |
+| :---: | --- | ---: |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:hFOr9nPyWt4C"><img src="assets/springer.svg" width="122" alt="Springer"></a> | [Multi-cohort transcriptomic integration reveals E2F-centered regulatory networks and lncRNA programs in primary glioblastoma](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:hFOr9nPyWt4C)<br>*Functional & Integrative Genomics* | 2026 |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:_kc_bZDykSQC"><img src="assets/mcp.svg" width="122" alt="Molecular &amp; Cellular Proteomics"></a> | [Bioinformatics-Guided Identification and Quantification of Biomarkers of *Crotalus atrox* Envenoming and Its Neutralization by Antivenom](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:_kc_bZDykSQC)<br>*Molecular & Cellular Proteomics* | 2025 |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ZeXyd9-uunAC"><img src="assets/elsevier.svg" width="122" alt="Elsevier"></a> | [Therapeutic potential of snake venom: Toxin distribution and opportunities in deep learning for novel drug discovery](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ZeXyd9-uunAC)<br>*Medicine in Drug Discovery* | 2024 |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:u-x6o8ySG0sC"><img src="assets/electronics.svg" width="122" alt="Electronics"></a> | [CXAI: Explaining convolutional neural networks for medical imaging diagnostic](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:u-x6o8ySG0sC)<br>*Electronics* | 2022 |
 
 [Full publication list on Google Scholar](https://scholar.google.co.in/citations?user=PSefkh4AAAAJ&hl=en)
 
