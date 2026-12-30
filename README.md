@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-mobile-cat-7ce7c59f.svg">
-  <img src="assets/profile-cat-fbeb0992.svg" width="100%" alt="Anas Bedraoui, PhD — rotating 3D protein and a kitten jumping across mass spectrum peaks">
+  <source media="(max-width: 600px)" srcset="assets/profile-mobile-fel-d1-3283fd76.svg">
+  <img src="assets/profile-fel-d1-60bb43ab.svg" width="100%" alt="Anas Bedraoui, PhD — rotating Fel d 1 cat allergen (PDB 1PUO) and a kitten jumping across mass spectrum peaks">
 </picture>
 
 <div align="center">
