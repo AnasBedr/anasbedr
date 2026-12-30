@@ -36,6 +36,13 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 
 [Full publication list on Google Scholar](https://scholar.google.co.in/citations?user=PSefkh4AAAAJ&hl=en)
 
+## Peer review
+
+| Journal or publisher | Reviewing experience |
+| --- | --- |
+| <a href="https://ieeeaccess.ieee.org/"><img src="assets/ieee-access.svg" width="154" alt="IEEE Access"></a> | I’ve completed **50+ peer reviews** for *IEEE Access*. |
+| <a href="https://www.frontiersin.org/"><img src="assets/frontiers.svg" width="154" alt="Frontiers"></a> | I’ve reviewed manuscripts for [Frontiers in Pharmacology](https://www.frontiersin.org/journals/pharmacology), [Frontiers in Immunology](https://www.frontiersin.org/journals/immunology), [Frontiers in Aging](https://www.frontiersin.org/journals/aging), and [Frontiers in Neuroscience](https://www.frontiersin.org/journals/neuroscience). |
+
 ## Selected talks
 
 - **Broad Institute of Harvard and MIT** · Cambridge, MA · June 2026
