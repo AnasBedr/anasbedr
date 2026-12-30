@@ -34,6 +34,7 @@ I’m also interested in developing **reporting guidelines for biomedical AI**. 
 ## Preprints
 
 - [**scDisentangle**: sequential disentanglement for single-cell perturbation response prediction](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:dhFuZR0502QC) · *bioRxiv* · November 2026
+- [**ProtBed**: a streamlined web platform for exploratory statistics and predictive modeling in quantitative mass spectrometry](https://doi.org/10.26434/chemrxiv.15010689/v1) · *ChemRxiv* · October 2026
 - [**Neurotox**: Deep learning decodes conserved hallmarks of neurotoxicity across venomous species](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:qxL8FJ1GzNcC) · *bioRxiv* · March 2026
 
 ## Peer review
