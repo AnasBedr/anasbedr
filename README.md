@@ -138,6 +138,13 @@ I designed and fabricated custom lower-limb prostheses, verified dimensions and 
 
 [Full publication list on Google Scholar](https://scholar.google.co.in/citations?user=PSefkh4AAAAJ&hl=en)
 
+## Writing
+
+| Journal | Essay | Year |
+| :---: | --- | ---: |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC"><img src="assets/science.svg" width="122" alt="Science"></a> | [The Imposter Club](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC) | 2025 |
+| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC"><img src="assets/elife.svg" width="122" alt="eLife"></a> | [Being a PhD student in Morocco today](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC) | 2024 |
+
 ## Preprints
 
 - [**scDisentangle**: sequential disentanglement for single-cell perturbation response prediction](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:dhFuZR0502QC) · *bioRxiv* · November 2026
@@ -199,13 +206,6 @@ I designed and fabricated custom lower-limb prostheses, verified dimensions and 
   Our paper described the development and testing of a low-cost prosthetic arm.
 - **SOLIDWORKS Champion · Dassault Systèmes** · Remote · June 2021  
   Dassault Systèmes recognized my technical expertise, community leadership and work in advanced CAD modeling.
-
-## Writing
-
-| Journal | Essay | Year |
-| :---: | --- | ---: |
-| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC"><img src="assets/science.svg" width="122" alt="Science"></a> | [The Imposter Club](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:ULOm3_A8WrAC) | 2025 |
-| <a href="https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC"><img src="assets/elife.svg" width="122" alt="eLife"></a> | [Being a PhD student in Morocco today](https://scholar.google.co.in/citations?view_op=view_citation&hl=en&user=PSefkh4AAAAJ&citation_for_view=PSefkh4AAAAJ:MXK_kJrjxJIC) | 2024 |
 
 ---
 
