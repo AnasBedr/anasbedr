@@ -12,7 +12,13 @@
 
 </div>
 
-I'm **Anas Bedraoui**, an incoming Postdoctoral Associate in Human Genetics at **The University of Texas Rio Grande Valley**. I study how protein sequences and molecular measurements can help explain neurotoxicity and reveal biomarkers of envenoming.
+I'm **Anas Bedraoui**, an incoming Postdoctoral Associate in Human Genetics at **The University of Texas Rio Grande Valley**.
+
+During my **PhD in Computational Biology**, I combined multi-omics and AI to study snake venom. I explored what protein sequences reveal about neurotoxicity and how molecular changes after a snakebite can help us track the effects of antivenom.
+
+Now I’m curious about **how AI agents powered by frontier models work**. How do they break a scientific question into steps, choose the right tools, and change course when the evidence contradicts their assumptions?
+
+The future I want to help build is one where a scientist can ask an AI agent, *“What would prove us wrong?”* and get back a test they can run and a line of reasoning they can challenge.
 
 ## What I'm working on
 
