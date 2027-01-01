@@ -63,7 +63,7 @@ I designed robotic automation and embedded control systems, modeled mechanical a
 ### Research and professional experience
 
 **Postdoctoral Associate in Human Genetics · The University of Texas Rio Grande Valley**  
-College of Science · Brownsville, Texas, USA · December 2026 – Present
+College of Science · Brownsville, Texas, USA · Jan 2026 – Present
 
 I lead [**SWAP-AI**](https://swap-ai.org/), a reporting guideline for scientific web applications and platforms built with artificial intelligence.
 
