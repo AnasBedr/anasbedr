@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-mobile-fel-d1-3283fd76.svg">
-  <img src="assets/profile-fel-d1-60bb43ab.svg" width="100%" alt="Anas Bedraoui, PhD — rotating Fel d 1 cat allergen (PDB 1PUO) and a kitten jumping across mass spectrum peaks">
+  <img src="assets/profile-fel-d1-60bb43ab.svg" width="100%" alt="Anas Bedraoui, PhD — A model of the cat allergen Fel d 1 (Protein Data Bank entry 1PUO) rotates as a kitten jumps across the peaks of a mass spectrum.">
 </picture>
 
 <div align="center">
